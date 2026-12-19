@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Log monitoring script for Weet AI v3
-LOG_DIR="/Users/zoopark/dev/weet-ai_v3(claude)"
+LOG_DIR="$(cd "$(dirname "$0")" && pwd)"
 DEV_LOG="$LOG_DIR/dev-server.log"
 ERROR_LOG="$LOG_DIR/error.log"
 RUNTIME_LOG="$LOG_DIR/runtime.log"

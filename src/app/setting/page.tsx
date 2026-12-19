@@ -448,7 +448,7 @@ export default function SettingPage() {
                         </div>
                         <div>
                             <h4 className="font-medium text-zinc-200">Weet AI Studio</h4>
-                            <p className="text-sm text-zinc-500">Version 3.0.0 (Claude Edition)</p>
+                            <p className="text-sm text-zinc-500">Version 3.0.0</p>
                         </div>
                     </div>
                 </SettingSection>

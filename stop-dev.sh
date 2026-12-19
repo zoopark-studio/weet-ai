@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Stop all development processes
-PROJECT_DIR="/Users/zoopark/dev/weet-ai_v3(claude)"
+PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$PROJECT_DIR"
 
 echo "================================"

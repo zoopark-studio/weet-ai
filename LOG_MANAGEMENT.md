@@ -147,21 +147,6 @@ grep "TypeError" error.log
 grep -oE "\[.*\]" error.log | cut -d' ' -f1 | sort | uniq -c
 ```
 
-## Claude에게 에러 수정 요청하기
-
-에러가 발생하면 다음과 같이 요청하세요:
-
-```
-에러를 수정해줘
-```
-
-Claude는 자동으로:
-1. `dev-server.log` 확인
-2. `error.log` 확인 (있는 경우)
-3. 에러 분석
-4. 코드 수정
-5. 필요시 서버 재시작
-
 ## 유용한 명령어 모음
 
 ```bash

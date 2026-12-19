@@ -81,7 +81,7 @@ GPU 가속에 필수입니다.
 ```cmd
 # Git 사용 시
 git clone [repository-url]
-cd weet-ai_v3(claude)
+cd weet-ai
 
 # 또는 ZIP 파일 압축 해제 후
 cd [프로젝트 폴더]
@@ -320,7 +320,7 @@ tile=256,  # 512 → 256으로 줄임
 ## 📁 최종 폴더 구조
 
 ```
-weet-ai_v3(claude)/
+weet-ai/
 ├── backend/                          # Python 백엔드
 │   ├── server.py                     # FastAPI 서버
 │   ├── requirements.txt              # Python 의존성

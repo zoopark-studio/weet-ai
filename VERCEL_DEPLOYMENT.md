@@ -342,7 +342,7 @@ Forwarding   https://abc123.ngrok.io -> http://localhost:8000
 ## 📁 최종 파일 구조
 
 ```
-weet-ai_v3(claude)/
+weet-ai/
 ├── backend/
 │   ├── server.py                 # CORS 설정 업데이트됨
 │   └── start-server.bat          # 백엔드 시작
